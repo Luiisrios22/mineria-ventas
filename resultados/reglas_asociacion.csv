@@ -1,0 +1,856 @@
+si,entonces,soporte,confianza,lift,largo,tickets
+Leche 1 L + Toallitas húmedas,Pañales x 30,0.0103,0.899,36.2529,3,276
+Toallitas húmedas,Pañales x 30,0.0178,0.8895,35.8694,2,475
+Pañales x 30,Toallitas húmedas,0.0178,0.7175,35.8694,2,475
+Leche 1 L + Pañales x 30,Toallitas húmedas,0.0103,0.7023,35.1079,3,276
+Limón 1 kg,Milanesas 1 kg,0.0109,0.9265,25.11,2,290
+Milanesas 1 kg,Limón 1 kg,0.0109,0.2944,25.11,2,290
+Puré de tomate + Queso cremoso 1 kg,Prepizza,0.0123,0.9088,20.8611,3,329
+"Gaseosa cola 2,25 L + Queso cremoso 1 kg",Prepizza,0.0103,0.9079,20.8394,3,276
+Detergente 500 ml,Lavandina 1 L,0.0161,0.6272,20.4932,2,429
+Lavandina 1 L,Detergente 500 ml,0.0161,0.5251,20.4932,2,429
+Detergente 500 ml,Papel higiénico x 4,0.0136,0.5322,20.3235,2,364
+Papel higiénico x 4,Detergente 500 ml,0.0136,0.5207,20.3235,2,364
+Papel higiénico x 4,Lavandina 1 L,0.0158,0.6037,19.7262,2,422
+Lavandina 1 L,Papel higiénico x 4,0.0158,0.5165,19.7262,2,422
+Papel higiénico x 4,Jabón en polvo 800 g,0.0105,0.402,19.583,2,281
+Jabón en polvo 800 g,Papel higiénico x 4,0.0105,0.5128,19.583,2,281
+Jabón en polvo 800 g,Lavandina 1 L,0.0123,0.5985,19.557,2,328
+Lavandina 1 L,Jabón en polvo 800 g,0.0123,0.4015,19.557,2,328
+Jabón en polvo 800 g,Detergente 500 ml,0.0101,0.4909,19.1578,2,269
+Detergente 500 ml,Jabón en polvo 800 g,0.0101,0.3933,19.1578,2,269
+Chorizos 1 kg + Pasta dental,Carbón 4 kg,0.0111,0.6868,17.9038,3,296
+Chorizos 1 kg + Soda 2 L,Carbón 4 kg,0.0182,0.685,17.8582,3,485
+Carbón 4 kg + Pasta dental,Chorizos 1 kg,0.0111,0.8655,17.6505,3,296
+Chorizos 1 kg + Harina 1 kg,Carbón 4 kg,0.0106,0.677,17.6498,3,283
+Carbón 4 kg + Lechuga,Chorizos 1 kg,0.0137,0.8652,17.6454,3,366
+"Aceite de girasol 1,5 L + Carbón 4 kg",Chorizos 1 kg,0.0105,0.8646,17.6325,3,281
+Lechuga + Papas 1 kg,Milanesas 1 kg,0.0119,0.6496,17.6049,3,317
+Carbón 4 kg + Mermelada,Chorizos 1 kg,0.0103,0.8598,17.5345,3,276
+Carbón 4 kg + Pan francés 1 kg,Chorizos 1 kg,0.0229,0.8579,17.4965,3,610
+Chorizos 1 kg + Pan francés 1 kg,Carbón 4 kg,0.0229,0.6711,17.4943,3,610
+"Gaseosa cola 2,25 L + Pan francés 1 kg",Chorizos 1 kg,0.0216,0.8546,17.4282,3,576
+Chorizos 1 kg + Papas 1 kg,Carbón 4 kg,0.0138,0.6685,17.4268,3,369
+Carbón 4 kg + Shampoo,Chorizos 1 kg,0.011,0.8542,17.4206,3,293
+"Gaseosa cola 2,25 L + Pan francés 1 kg",Carbón 4 kg,0.0169,0.6677,17.4053,3,450
+Chorizos 1 kg + Mermelada,Carbón 4 kg,0.0103,0.6651,17.3377,3,276
+Carbón 4 kg + Carne picada 1 kg,Chorizos 1 kg,0.0103,0.8483,17.2997,3,274
+Carbón 4 kg + Cebolla 1 kg,Chorizos 1 kg,0.0113,0.8479,17.2913,3,301
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Carbón 4 kg,0.0193,0.6628,17.2789,3,515
+Agua mineral 2 L + Chorizos 1 kg,Carbón 4 kg,0.0103,0.6619,17.2545,3,276
+Chorizos 1 kg + Shampoo,Carbón 4 kg,0.011,0.6599,17.2034,3,293
+"Carbón 4 kg + Gaseosa cola 2,25 L",Chorizos 1 kg,0.0193,0.8429,17.1892,3,515
+Carbón 4 kg + Tomate 1 kg,Chorizos 1 kg,0.0202,0.8424,17.1801,3,540
+Chorizos 1 kg + Lechuga,Carbón 4 kg,0.0137,0.6583,17.1607,3,366
+"Gaseosa cola 2,25 L + Lechuga",Chorizos 1 kg,0.0129,0.8415,17.1603,3,345
+Chorizos 1 kg + Galletitas dulces,Carbón 4 kg,0.0114,0.658,17.1538,3,304
+Carbón 4 kg + Té x 25,Chorizos 1 kg,0.0105,0.8408,17.1476,3,280
+Carbón 4 kg + Soda 2 L,Chorizos 1 kg,0.0182,0.8406,17.1418,3,485
+Chorizos 1 kg + Té x 25,Carbón 4 kg,0.0105,0.6573,17.1348,3,280
+Chorizos 1 kg + Tomate 1 kg,Carbón 4 kg,0.0202,0.6569,17.1258,3,540
+"Aceite de girasol 1,5 L + Chorizos 1 kg",Carbón 4 kg,0.0105,0.6565,17.1156,3,281
+Carbón 4 kg + Pollo entero,Chorizos 1 kg,0.0107,0.8387,17.1042,3,286
+Cebolla 1 kg + Chorizos 1 kg,Carbón 4 kg,0.0113,0.6558,17.0956,3,301
+Carbón 4 kg + Leche 1 L,Chorizos 1 kg,0.0133,0.8376,17.0825,3,356
+Carbón 4 kg,Chorizos 1 kg,0.0321,0.8369,17.0675,2,857
+Chorizos 1 kg,Carbón 4 kg,0.0321,0.6547,17.0675,2,857
+Chorizos 1 kg + Pollo entero,Carbón 4 kg,0.0107,0.6545,17.0614,3,286
+Carbón 4 kg + Papas 1 kg,Chorizos 1 kg,0.0138,0.833,16.9869,3,369
+Chorizos 1 kg + Huevos x 12,Carbón 4 kg,0.0117,0.6514,16.9804,3,312
+"Gaseosa cola 2,25 L + Lechuga",Carbón 4 kg,0.01,0.6512,16.9769,3,267
+Carbón 4 kg + Manzana 1 kg,Chorizos 1 kg,0.0102,0.8318,16.9633,3,272
+Carne picada 1 kg + Chorizos 1 kg,Carbón 4 kg,0.0103,0.6493,16.9265,3,274
+Arroz 1 kg + Chorizos 1 kg,Carbón 4 kg,0.0106,0.6476,16.8824,3,283
+Banana 1 kg + Carbón 4 kg,Chorizos 1 kg,0.0114,0.8266,16.8564,3,305
+Carbón 4 kg + Harina 1 kg,Chorizos 1 kg,0.0106,0.8251,16.8261,3,283
+Agua mineral 2 L + Carbón 4 kg,Chorizos 1 kg,0.0103,0.8214,16.7517,3,276
+Carbón 4 kg + Galletitas dulces,Chorizos 1 kg,0.0114,0.8194,16.7105,3,304
+Carbón 4 kg + Huevos x 12,Chorizos 1 kg,0.0117,0.8189,16.7001,3,312
+Arroz 1 kg + Carbón 4 kg,Chorizos 1 kg,0.0106,0.8179,16.6802,3,283
+Banana 1 kg + Chorizos 1 kg,Carbón 4 kg,0.0114,0.6381,16.6342,3,305
+Chorizos 1 kg + Manzana 1 kg,Carbón 4 kg,0.0102,0.6282,16.3761,3,272
+Lechuga + Pan francés 1 kg,Chorizos 1 kg,0.0149,0.7877,16.0639,3,397
+Chorizos 1 kg + Leche 1 L,Carbón 4 kg,0.0133,0.6117,15.9462,3,356
+Lechuga + Pan francés 1 kg,Carbón 4 kg,0.0114,0.6032,15.7244,3,304
+Huevos x 12 + Papas 1 kg,Milanesas 1 kg,0.0145,0.5367,14.5441,3,388
+"Gaseosa cola 2,25 L + Tomate 1 kg",Carbón 4 kg,0.0144,0.5564,14.5039,3,385
+"Gaseosa cola 2,25 L + Soda 2 L",Carbón 4 kg,0.0133,0.5554,14.4784,3,356
+"Gaseosa cola 2,25 L + Tomate 1 kg",Chorizos 1 kg,0.0184,0.7081,14.4404,3,490
+Lechuga + Soda 2 L,Chorizos 1 kg,0.0116,0.6851,13.9724,3,309
+"Gaseosa cola 2,25 L + Soda 2 L",Chorizos 1 kg,0.0163,0.6786,13.8395,3,435
+Milanesas 1 kg + Tomate 1 kg,Lechuga,0.0108,0.4652,13.7208,3,287
+Papas 1 kg + Tomate 1 kg,Milanesas 1 kg,0.0171,0.5033,13.6403,3,457
+"Gaseosa cola 2,25 L + Leche 1 L",Chorizos 1 kg,0.012,0.6571,13.4002,3,320
+Lechuga + Tomate 1 kg,Milanesas 1 kg,0.0108,0.4848,13.1387,3,287
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Lechuga,0.0129,0.444,13.0972,3,345
+Chorizos 1 kg + Tomate 1 kg,Lechuga,0.0135,0.4392,12.9544,3,361
+Carbón 4 kg + Tomate 1 kg,Lechuga,0.0105,0.4384,12.9309,3,281
+"Carbón 4 kg + Gaseosa cola 2,25 L",Lechuga,0.01,0.437,12.89,3,267
+Chorizos 1 kg + Pan francés 1 kg,Lechuga,0.0149,0.4367,12.8827,3,397
+Chorizos 1 kg + Soda 2 L,Lechuga,0.0116,0.4364,12.8738,3,309
+"Gaseosa cola 2,25 L + Papas 1 kg",Chorizos 1 kg,0.0118,0.6307,12.8629,3,316
+Milanesas 1 kg + Papas 1 kg,Lechuga,0.0119,0.4354,12.8443,3,317
+"Gaseosa cola 2,25 L + Pan francés 1 kg",Lechuga,0.011,0.4347,12.823,3,293
+"Banana 1 kg + Gaseosa cola 2,25 L",Chorizos 1 kg,0.0107,0.6196,12.6351,3,285
+"Cebolla 1 kg + Gaseosa cola 2,25 L",Chorizos 1 kg,0.0105,0.6195,12.6331,3,280
+Carbón 4 kg + Pan francés 1 kg,Lechuga,0.0114,0.4276,12.612,3,304
+Lechuga,Milanesas 1 kg,0.0158,0.4652,12.6074,2,421
+Milanesas 1 kg,Lechuga,0.0158,0.4274,12.6074,2,421
+Carbón 4 kg + Chorizos 1 kg,Lechuga,0.0137,0.4271,12.5974,3,366
+Lechuga,Chorizos 1 kg,0.0208,0.6144,12.529,2,556
+Chorizos 1 kg,Lechuga,0.0208,0.4248,12.529,2,556
+Lechuga + Tomate 1 kg,Chorizos 1 kg,0.0135,0.6098,12.4359,3,361
+Lechuga + Tomate 1 kg,Carbón 4 kg,0.0105,0.4747,12.3741,3,281
+"Gaseosa cola 2,25 L + Huevos x 12",Chorizos 1 kg,0.0105,0.6061,12.3597,3,280
+Lechuga,Carbón 4 kg,0.0158,0.4674,12.1849,2,423
+Carbón 4 kg,Lechuga,0.0158,0.4131,12.1849,2,423
+"Galletitas dulces + Gaseosa cola 2,25 L",Chorizos 1 kg,0.0101,0.5736,11.6969,3,269
+Huevos x 12 + Tomate 1 kg,Milanesas 1 kg,0.0124,0.4288,11.62,3,331
+Salame 200 g,Jamón cocido 200 g,0.0174,0.6409,11.5989,2,464
+Jamón cocido 200 g,Salame 200 g,0.0174,0.3146,11.5989,2,464
+Soda 2 L + Tomate 1 kg,Carbón 4 kg,0.0136,0.4337,11.3061,3,363
+Galletitas dulces + Papas 1 kg,Milanesas 1 kg,0.0106,0.4081,11.0602,3,282
+Mortadela 200 g,Jamón cocido 200 g,0.0162,0.611,11.0587,2,432
+Jamón cocido 200 g,Mortadela 200 g,0.0162,0.2929,11.0587,2,432
+Banana 1 kg + Papas 1 kg,Milanesas 1 kg,0.0107,0.4057,10.9944,3,286
+Pan francés 1 kg + Queso cremoso 1 kg,Jamón cocido 200 g,0.0152,0.5953,10.7741,3,406
+Soda 2 L + Tomate 1 kg,Chorizos 1 kg,0.0165,0.5257,10.7206,3,440
+Pan francés 1 kg + Tomate 1 kg,Carbón 4 kg,0.0172,0.4078,10.6311,3,460
+Pan francés 1 kg + Tomate 1 kg,Chorizos 1 kg,0.022,0.5204,10.6125,3,587
+Papas 1 kg + Tomate 1 kg,Lechuga,0.0121,0.3557,10.493,3,323
+Pan francés 1 kg + Soda 2 L,Carbón 4 kg,0.0152,0.3994,10.4123,3,405
+Soda 2 L + Tomate 1 kg,Lechuga,0.0108,0.3453,10.1848,3,289
+Pan francés 1 kg + Soda 2 L,Chorizos 1 kg,0.019,0.499,10.1766,3,506
+Leche 1 L + Papas 1 kg,Milanesas 1 kg,0.0117,0.341,9.2405,3,313
+Cebolla 1 kg + Tomate 1 kg,Chorizos 1 kg,0.0107,0.4462,9.0991,3,286
+Shampoo + Tomate 1 kg,Chorizos 1 kg,0.0105,0.4384,8.94,3,281
+Pan francés 1 kg + Papas 1 kg,Carbón 4 kg,0.0114,0.3412,8.8953,3,303
+Arroz 1 kg + Tomate 1 kg,Chorizos 1 kg,0.0103,0.4297,8.7628,3,275
+Pan francés 1 kg + Tomate 1 kg,Lechuga,0.0125,0.2952,8.708,3,333
+Pollo entero + Tomate 1 kg,Chorizos 1 kg,0.0103,0.4264,8.6949,3,275
+Banana 1 kg + Tomate 1 kg,Chorizos 1 kg,0.0114,0.4256,8.6787,3,303
+"Aceite de girasol 1,5 L + Tomate 1 kg",Chorizos 1 kg,0.0102,0.4252,8.672,3,273
+Prepizza + Puré de tomate,Queso cremoso 1 kg,0.0123,0.6219,8.6471,3,329
+Pan francés 1 kg + Papas 1 kg,Chorizos 1 kg,0.0141,0.4234,8.6351,3,376
+Cebolla 1 kg + Pan francés 1 kg,Chorizos 1 kg,0.0119,0.4206,8.5782,3,318
+Banana 1 kg + Fideos secos 500 g,Queso rallado 150 g,0.0105,0.568,8.5658,3,280
+Pan francés 1 kg + Queso rallado 150 g,Salsa lista,0.0105,0.4929,8.5281,3,279
+Pasta dental + Tomate 1 kg,Chorizos 1 kg,0.01,0.4178,8.5212,3,267
+"Gaseosa cola 2,25 L + Prepizza",Queso cremoso 1 kg,0.0103,0.6093,8.4711,3,276
+Prepizza,Queso cremoso 1 kg,0.0265,0.6079,8.4522,2,707
+Queso cremoso 1 kg,Prepizza,0.0265,0.3682,8.4522,2,707
+Carne picada 1 kg + Pan francés 1 kg,Chorizos 1 kg,0.0114,0.4134,8.43,3,303
+Papas 1 kg + Soda 2 L,Chorizos 1 kg,0.0108,0.4105,8.3717,3,289
+Pan francés 1 kg + Pasta dental,Chorizos 1 kg,0.0114,0.4073,8.3054,3,303
+Harina 1 kg + Pan francés 1 kg,Chorizos 1 kg,0.0111,0.4057,8.2744,3,297
+Pan francés 1 kg + Shampoo,Chorizos 1 kg,0.0114,0.4056,8.272,3,303
+Pan francés 1 kg + Salsa lista,Queso rallado 150 g,0.0105,0.5471,8.2507,3,279
+Arroz 1 kg + Pan francés 1 kg,Chorizos 1 kg,0.0112,0.4035,8.2289,3,299
+Manzana 1 kg + Pan francés 1 kg,Chorizos 1 kg,0.0115,0.4029,8.2163,3,307
+Puré de tomate + Queso rallado 150 g,Salsa lista,0.0117,0.4749,8.2159,3,312
+Fideos secos 500 g + Leche 1 L,Queso rallado 150 g,0.0108,0.5432,8.193,3,289
+Fideos secos 500 g + Papas 1 kg,Queso rallado 150 g,0.0112,0.5426,8.1842,3,299
+Pan francés 1 kg + Pollo entero,Chorizos 1 kg,0.0112,0.4011,8.1792,3,300
+Pan francés 1 kg + Té x 25,Chorizos 1 kg,0.0113,0.4008,8.1737,3,301
+Puré de tomate + Salsa lista,Queso rallado 150 g,0.0117,0.5417,8.1694,3,312
+Banana 1 kg + Pan francés 1 kg,Chorizos 1 kg,0.0126,0.4005,8.1671,3,336
+Pan francés 1 kg + Soda 2 L,Lechuga,0.0105,0.2761,8.1452,3,280
+Jugo en polvo + Pan francés 1 kg,Chorizos 1 kg,0.0107,0.3986,8.1288,3,285
+Chocolate 100 g,Papas fritas 150 g,0.0103,0.4077,8.0855,2,276
+Galletitas dulces + Pan francés 1 kg,Chorizos 1 kg,0.0117,0.3962,8.0794,3,311
+Mermelada + Pan francés 1 kg,Chorizos 1 kg,0.0105,0.396,8.0766,3,280
+Chicles,Alfajor,0.011,0.4395,8.0518,2,294
+"Alfajor + Gaseosa cola 2,25 L",Papas fritas 150 g,0.0102,0.4044,8.0213,3,273
+Papas 1 kg + Queso rallado 150 g,Fideos secos 500 g,0.0112,0.8952,8.0166,3,299
+Chocolate 100 g,Alfajor,0.0111,0.4372,8.0108,2,296
+Huevos x 12 + Tomate 1 kg,Chorizos 1 kg,0.0114,0.3925,8.0042,3,303
+Fideos secos 500 g + Puré de tomate,Salsa lista,0.0189,0.4612,7.9789,3,505
+Huevos x 12 + Pan francés 1 kg,Chorizos 1 kg,0.0118,0.3896,7.9461,3,316
+Pan francés 1 kg + Puré de tomate,Fideos secos 500 g,0.0128,0.884,7.9164,3,343
+Banana 1 kg + Queso rallado 150 g,Fideos secos 500 g,0.0105,0.8833,7.9098,3,280
+Agua mineral 2 L + Pan francés 1 kg,Chorizos 1 kg,0.0105,0.3873,7.8979,3,280
+Salsa lista,Queso rallado 150 g,0.0303,0.5237,7.8977,2,808
+Queso rallado 150 g,Salsa lista,0.0303,0.4565,7.8977,2,808
+Fideos secos 500 g + Puré de tomate,Queso rallado 150 g,0.0215,0.5233,7.8922,3,573
+Fideos secos 500 g + Pan francés 1 kg,Salsa lista,0.016,0.4561,7.8909,3,426
+Fideos secos 500 g + Salsa lista,Queso rallado 150 g,0.026,0.5218,7.8703,3,693
+Papas 1 kg + Tomate 1 kg,Carbón 4 kg,0.0103,0.3018,7.8667,3,274
+Queso rallado 150 g + Tomate 1 kg,Fideos secos 500 g,0.01,0.8783,7.8651,3,267
+Fideos secos 500 g + Pan francés 1 kg,Queso rallado 150 g,0.0182,0.5214,7.8639,3,487
+Papas fritas 150 g,Alfajor,0.0216,0.4287,7.8542,2,577
+Alfajor,Papas fritas 150 g,0.0216,0.396,7.8542,2,577
+"Aceite de girasol 1,5 L + Pan francés 1 kg",Chorizos 1 kg,0.0114,0.385,7.8516,3,303
+Puré de tomate + Salsa lista,Fideos secos 500 g,0.0189,0.8767,7.8512,3,505
+Leche 1 L + Milanesas 1 kg,Papas 1 kg,0.0117,0.7672,7.8345,3,313
+"Gaseosa cola 2,25 L + Papas fritas 150 g",Alfajor,0.0102,0.4272,7.8277,3,273
+Fideos secos 500 g + Queso rallado 150 g,Salsa lista,0.026,0.4521,7.8209,3,693
+Puré de tomate + Queso rallado 150 g,Fideos secos 500 g,0.0215,0.8721,7.8101,3,573
+Queso rallado 150 g,Fideos secos 500 g,0.0574,0.8661,7.756,2,1533
+Fideos secos 500 g,Queso rallado 150 g,0.0574,0.5143,7.756,2,1533
+Papas 1 kg + Tomate 1 kg,Chorizos 1 kg,0.0129,0.3789,7.7261,3,344
+Salsa lista,Fideos secos 500 g,0.0497,0.8607,7.7073,2,1328
+Fideos secos 500 g,Salsa lista,0.0497,0.4455,7.7073,2,1328
+Pan francés 1 kg + Queso rallado 150 g,Fideos secos 500 g,0.0182,0.8604,7.7051,3,487
+Lechuga + Milanesas 1 kg,Papas 1 kg,0.0119,0.753,7.6896,3,317
+Galletitas dulces + Tomate 1 kg,Chorizos 1 kg,0.0109,0.3769,7.6872,3,291
+Queso rallado 150 g + Salsa lista,Fideos secos 500 g,0.026,0.8577,7.6805,3,693
+Galletitas dulces + Milanesas 1 kg,Papas 1 kg,0.0106,0.75,7.6592,3,282
+Banana 1 kg + Milanesas 1 kg,Papas 1 kg,0.0107,0.7487,7.6459,3,286
+Leche 1 L + Queso rallado 150 g,Fideos secos 500 g,0.0108,0.8525,7.6342,3,289
+Fideos secos 500 g + Tomate 1 kg,Queso rallado 150 g,0.01,0.5019,7.5693,3,267
+Milanesas 1 kg + Tomate 1 kg,Papas 1 kg,0.0171,0.7407,7.5641,3,457
+Milanesas 1 kg,Papas 1 kg,0.0273,0.7391,7.5478,2,728
+Papas 1 kg,Milanesas 1 kg,0.0273,0.2785,7.5478,2,728
+Pan francés 1 kg + Salsa lista,Fideos secos 500 g,0.016,0.8353,7.4801,3,426
+Leche 1 L + Tomate 1 kg,Chorizos 1 kg,0.014,0.3627,7.3961,3,375
+Huevos x 12 + Milanesas 1 kg,Papas 1 kg,0.0145,0.7225,7.3787,3,388
+Leche 1 L + Soda 2 L,Chorizos 1 kg,0.0113,0.3456,7.0476,3,301
+Leche 1 L + Tomate 1 kg,Carbón 4 kg,0.0101,0.2611,6.8073,3,270
+Prepizza + Queso cremoso 1 kg,Puré de tomate,0.0123,0.4653,6.7808,3,329
+Prepizza,Puré de tomate,0.0198,0.4549,6.628,2,529
+Puré de tomate,Prepizza,0.0198,0.2888,6.628,2,529
+Lechuga + Milanesas 1 kg,Tomate 1 kg,0.0108,0.6817,6.4901,3,287
+Jamón cocido 200 g,Queso cremoso 1 kg,0.0258,0.4664,6.4852,2,688
+Queso cremoso 1 kg,Jamón cocido 200 g,0.0258,0.3583,6.4852,2,688
+Jamón cocido 200 g + Pan francés 1 kg,Queso cremoso 1 kg,0.0152,0.464,6.4513,3,406
+Mortadela 200 g,Queso cremoso 1 kg,0.0121,0.4569,6.352,2,323
+Carbón 4 kg + Lechuga,Tomate 1 kg,0.0105,0.6643,6.3244,3,281
+Lechuga + Papas 1 kg,Tomate 1 kg,0.0121,0.6619,6.3014,3,323
+Lechuga + Pan francés 1 kg,Tomate 1 kg,0.0125,0.6607,6.2902,3,333
+Lechuga,Tomate 1 kg,0.0222,0.6541,6.2277,2,592
+Milanesas 1 kg,Huevos x 12,0.0201,0.5452,6.2221,2,537
+"Gaseosa cola 2,25 L + Pan francés 1 kg",Tomate 1 kg,0.0164,0.6513,6.2009,3,439
+Salame 200 g,Queso cremoso 1 kg,0.0121,0.4448,6.1837,2,322
+Chorizos 1 kg + Lechuga,Tomate 1 kg,0.0135,0.6493,6.1814,3,361
+"Carbón 4 kg + Gaseosa cola 2,25 L",Soda 2 L,0.0133,0.5827,6.1697,3,356
+Carbón 4 kg + Pan francés 1 kg,Tomate 1 kg,0.0172,0.647,6.1594,3,460
+Chorizos 1 kg + Pan francés 1 kg,Tomate 1 kg,0.022,0.6458,6.1479,3,587
+Chorizos 1 kg + Leche 1 L,Tomate 1 kg,0.014,0.6443,6.1342,3,375
+"Gaseosa cola 2,25 L + Pan francés 1 kg",Soda 2 L,0.0146,0.5786,6.1272,3,390
+Milanesas 1 kg + Tomate 1 kg,Huevos x 12,0.0124,0.5365,6.1227,3,331
+Lechuga + Soda 2 L,Tomate 1 kg,0.0108,0.6408,6.1006,3,289
+Milanesas 1 kg + Papas 1 kg,Huevos x 12,0.0145,0.533,6.0828,3,388
+"Aceite de girasol 1,5 L + Chorizos 1 kg",Tomate 1 kg,0.0102,0.6379,6.0725,3,273
+Carbón 4 kg + Leche 1 L,Tomate 1 kg,0.0101,0.6353,6.0482,3,270
+Banana 1 kg + Chorizos 1 kg,Tomate 1 kg,0.0114,0.6339,6.0349,3,303
+Carbón 4 kg + Pan francés 1 kg,Soda 2 L,0.0152,0.5696,6.0317,3,405
+Chorizos 1 kg + Shampoo,Tomate 1 kg,0.0105,0.6329,6.0253,3,281
+Chorizos 1 kg + Huevos x 12,Tomate 1 kg,0.0114,0.6326,6.0223,3,303
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Tomate 1 kg,0.0184,0.6306,6.0038,3,490
+"Carbón 4 kg + Gaseosa cola 2,25 L",Tomate 1 kg,0.0144,0.6301,5.9989,3,385
+Carbón 4 kg + Chorizos 1 kg,Tomate 1 kg,0.0202,0.6301,5.9988,3,540
+Carbón 4 kg + Tomate 1 kg,Soda 2 L,0.0136,0.5663,5.9966,3,363
+Chorizos 1 kg + Galletitas dulces,Tomate 1 kg,0.0109,0.6299,5.9966,3,291
+Carbón 4 kg + Chorizos 1 kg,Soda 2 L,0.0182,0.5659,5.9926,3,485
+Arroz 1 kg + Chorizos 1 kg,Tomate 1 kg,0.0103,0.6293,5.9911,3,275
+Chorizos 1 kg + Pollo entero,Tomate 1 kg,0.0103,0.6293,5.9911,3,275
+Carbón 4 kg + Soda 2 L,Tomate 1 kg,0.0136,0.6291,5.9894,3,363
+Chorizos 1 kg,Tomate 1 kg,0.0308,0.628,5.9784,2,822
+Tomate 1 kg,Chorizos 1 kg,0.0308,0.2932,5.9784,2,822
+Milanesas 1 kg + Papas 1 kg,Tomate 1 kg,0.0171,0.6277,5.9764,3,457
+Carbón 4 kg,Soda 2 L,0.0216,0.5635,5.9667,2,577
+Milanesas 1 kg,Tomate 1 kg,0.0231,0.6264,5.9635,2,617
+Carbón 4 kg,Tomate 1 kg,0.024,0.626,5.9595,2,641
+Chorizos 1 kg + Papas 1 kg,Tomate 1 kg,0.0129,0.6232,5.933,3,344
+Cebolla 1 kg + Chorizos 1 kg,Tomate 1 kg,0.0107,0.6231,5.9321,3,286
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Soda 2 L,0.0163,0.5598,5.9282,3,435
+Chorizos 1 kg + Soda 2 L,Tomate 1 kg,0.0165,0.6215,5.9166,3,440
+Chorizos 1 kg + Pasta dental,Tomate 1 kg,0.01,0.6195,5.8977,3,267
+Chorizos 1 kg + Pan francés 1 kg,Soda 2 L,0.019,0.5567,5.8945,3,506
+Carbón 4 kg + Papas 1 kg,Tomate 1 kg,0.0103,0.6185,5.8884,3,274
+Chorizos 1 kg + Lechuga,Soda 2 L,0.0116,0.5558,5.8849,3,309
+Lechuga + Pan francés 1 kg,Soda 2 L,0.0105,0.5556,5.8828,3,280
+Huevos x 12 + Milanesas 1 kg,Tomate 1 kg,0.0124,0.6164,5.8682,3,331
+Milanesas 1 kg,Chorizos 1 kg,0.0104,0.2822,5.7557,2,278
+Chorizos 1 kg,Soda 2 L,0.0265,0.5409,5.7273,2,708
+Soda 2 L,Chorizos 1 kg,0.0265,0.2808,5.7273,2,708
+Chorizos 1 kg + Tomate 1 kg,Soda 2 L,0.0165,0.5353,5.6681,3,440
+Chorizos 1 kg + Pan francés 1 kg,"Gaseosa cola 2,25 L",0.0216,0.6337,5.6612,3,576
+Carbón 4 kg + Pan francés 1 kg,"Gaseosa cola 2,25 L",0.0169,0.6329,5.6545,3,450
+Carbón 4 kg + Lechuga,"Gaseosa cola 2,25 L",0.01,0.6312,5.6392,3,267
+Queso rallado 150 g + Salsa lista,Puré de tomate,0.0117,0.3861,5.6266,3,312
+Lechuga + Tomate 1 kg,Papas 1 kg,0.0121,0.5456,5.5719,3,323
+Chorizos 1 kg + Papas 1 kg,Soda 2 L,0.0108,0.5236,5.5439,3,289
+Chorizos 1 kg + Lechuga,"Gaseosa cola 2,25 L",0.0129,0.6205,5.5436,3,345
+Fideos secos 500 g + Salsa lista,Puré de tomate,0.0189,0.3803,5.5411,3,505
+Carbón 4 kg + Soda 2 L,"Gaseosa cola 2,25 L",0.0133,0.617,5.5122,3,356
+Lechuga,Papas 1 kg,0.0183,0.5392,5.5068,2,488
+Chorizos 1 kg + Soda 2 L,"Gaseosa cola 2,25 L",0.0163,0.6144,5.4892,3,435
+Chorizos 1 kg + Leche 1 L,Soda 2 L,0.0113,0.5172,5.4765,3,301
+Cebolla 1 kg + Chorizos 1 kg,"Gaseosa cola 2,25 L",0.0105,0.61,5.45,3,280
+Fideos secos 500 g + Queso rallado 150 g,Puré de tomate,0.0215,0.3738,5.4465,3,573
+Salsa lista,Puré de tomate,0.0216,0.3733,5.4395,2,576
+Puré de tomate,Salsa lista,0.0216,0.3144,5.4395,2,576
+Queso rallado 150 g,Puré de tomate,0.0246,0.3712,5.4087,2,657
+Puré de tomate,Queso rallado 150 g,0.0246,0.3586,5.4087,2,657
+Carbón 4 kg + Chorizos 1 kg,"Gaseosa cola 2,25 L",0.0193,0.6009,5.3688,3,515
+Carbón 4 kg + Tomate 1 kg,"Gaseosa cola 2,25 L",0.0144,0.6006,5.366,3,385
+Puré de tomate,Fideos secos 500 g,0.041,0.5977,5.3525,2,1095
+Fideos secos 500 g,Puré de tomate,0.041,0.3673,5.3525,2,1095
+Fideos secos 500 g + Pan francés 1 kg,Puré de tomate,0.0128,0.3672,5.3512,3,343
+Carbón 4 kg,"Gaseosa cola 2,25 L",0.0229,0.5967,5.3308,2,611
+Banana 1 kg + Chorizos 1 kg,"Gaseosa cola 2,25 L",0.0107,0.5962,5.3268,3,285
+Chorizos 1 kg + Tomate 1 kg,"Gaseosa cola 2,25 L",0.0184,0.5961,5.3257,3,490
+Chorizos 1 kg,"Gaseosa cola 2,25 L",0.0291,0.5936,5.3031,2,777
+"Gaseosa cola 2,25 L",Chorizos 1 kg,0.0291,0.26,5.3031,2,777
+Lechuga,Soda 2 L,0.0169,0.4983,5.277,2,451
+Chorizos 1 kg + Huevos x 12,"Gaseosa cola 2,25 L",0.0105,0.5846,5.2224,3,280
+"Gaseosa cola 2,25 L + Tomate 1 kg",Soda 2 L,0.0127,0.4913,5.2027,3,340
+Chorizos 1 kg + Galletitas dulces,"Gaseosa cola 2,25 L",0.0101,0.5823,5.2019,3,269
+Lechuga + Pan francés 1 kg,"Gaseosa cola 2,25 L",0.011,0.5813,5.1938,3,293
+Lechuga + Tomate 1 kg,Soda 2 L,0.0108,0.4882,5.1693,3,289
+Chorizos 1 kg + Papas 1 kg,"Gaseosa cola 2,25 L",0.0118,0.5725,5.1144,3,316
+"Gaseosa cola 2,25 L + Soda 2 L",Tomate 1 kg,0.0127,0.5304,5.0498,3,340
+Papas 1 kg + Pollo entero,Tomate 1 kg,0.011,0.5288,5.0341,3,294
+Huevos x 12 + Tomate 1 kg,Papas 1 kg,0.0142,0.4896,5.0003,3,378
+Huevos x 12 + Papas 1 kg,Tomate 1 kg,0.0142,0.5228,4.9774,3,378
+Bizcochos + Galletitas de agua,Azúcar 1 kg,0.013,0.5492,4.9414,3,346
+Bizcochos + Galletitas de agua,Yerba mate 1 kg,0.0204,0.8635,4.9212,3,544
+Chorizos 1 kg + Leche 1 L,"Gaseosa cola 2,25 L",0.012,0.5498,4.9122,3,320
+Facturas x 6 + Yerba mate 1 kg,Azúcar 1 kg,0.0116,0.5421,4.8775,3,309
+Bizcochos + Yerba mate 1 kg,Azúcar 1 kg,0.0303,0.5414,4.8715,3,810
+Galletitas de agua,Yerba mate 1 kg,0.0644,0.8531,4.862,2,1719
+Yerba mate 1 kg,Galletitas de agua,0.0644,0.367,4.862,2,1719
+Yerba mate 1 kg,Azúcar 1 kg,0.0947,0.5397,4.8559,2,2528
+Azúcar 1 kg,Yerba mate 1 kg,0.0947,0.852,4.8559,2,2528
+Galletitas de agua,Azúcar 1 kg,0.0406,0.5385,4.8447,2,1085
+Azúcar 1 kg,Galletitas de agua,0.0406,0.3657,4.8447,2,1085
+Azúcar 1 kg + Galletitas de agua,Yerba mate 1 kg,0.0345,0.8498,4.843,3,922
+Azúcar 1 kg + Bizcochos,Yerba mate 1 kg,0.0303,0.8482,4.8339,3,810
+Azúcar 1 kg + Yerba mate 1 kg,Galletitas de agua,0.0345,0.3647,4.8318,3,922
+Galletitas de agua + Yerba mate 1 kg,Azúcar 1 kg,0.0345,0.5364,4.8258,3,922
+Bizcochos + Yerba mate 1 kg,Galletitas de agua,0.0204,0.3636,4.8175,3,544
+Azúcar 1 kg + Bizcochos,Galletitas de agua,0.013,0.3623,4.7998,3,346
+"Aceite de girasol 1,5 L + Papas 1 kg",Tomate 1 kg,0.0106,0.5035,4.7939,3,284
+"Aceite de girasol 1,5 L + Soda 2 L",Tomate 1 kg,0.01,0.5028,4.7871,3,267
+Papas 1 kg + Shampoo,Tomate 1 kg,0.0104,0.5009,4.7687,3,278
+Arroz 1 kg + Papas 1 kg,Tomate 1 kg,0.0111,0.5,4.7602,3,295
+Harina 1 kg + Tomate 1 kg,Papas 1 kg,0.0107,0.4658,4.7569,3,286
+Papas 1 kg + Tomate 1 kg,Huevos x 12,0.0142,0.4163,4.7512,3,378
+Papas 1 kg + Soda 2 L,Tomate 1 kg,0.0131,0.4972,4.7331,3,350
+Azúcar 1 kg + Facturas x 6,Yerba mate 1 kg,0.0116,0.8284,4.7213,3,309
+Huevos x 12 + Soda 2 L,Tomate 1 kg,0.0115,0.4951,4.7139,3,306
+Arroz 1 kg + Tomate 1 kg,Papas 1 kg,0.0111,0.4609,4.7072,3,295
+Harina 1 kg + Papas 1 kg,Tomate 1 kg,0.0107,0.4931,4.6945,3,286
+Lechuga,Huevos x 12,0.0139,0.411,4.6913,2,372
+Galletitas dulces + Papas 1 kg,Tomate 1 kg,0.0127,0.4906,4.6706,3,339
+Papas 1 kg + Pasta dental,Tomate 1 kg,0.0104,0.4894,4.6596,3,278
+Pollo entero + Tomate 1 kg,Papas 1 kg,0.011,0.4558,4.6549,3,294
+Huevos x 12 + Soda 2 L,Papas 1 kg,0.0105,0.4515,4.6104,3,279
+Jugo en polvo + Papas 1 kg,Tomate 1 kg,0.0101,0.483,4.5984,3,270
+Cebolla 1 kg + Papas 1 kg,Tomate 1 kg,0.0105,0.4787,4.5574,3,281
+Mermelada + Papas 1 kg,Tomate 1 kg,0.01,0.4768,4.5392,3,267
+Jugo en polvo + Tomate 1 kg,Papas 1 kg,0.0101,0.4441,4.5351,3,270
+Papas 1 kg + Soda 2 L,Huevos x 12,0.0105,0.3963,4.523,3,279
+Banana 1 kg + Tomate 1 kg,Papas 1 kg,0.0118,0.4424,4.5181,3,315
+Yogur bebible 1 L,Galletitas dulces,0.0171,0.5396,4.518,2,457
+Galletitas dulces + Soda 2 L,Tomate 1 kg,0.0112,0.4745,4.5176,3,298
+"Aceite de girasol 1,5 L + Tomate 1 kg",Papas 1 kg,0.0106,0.4424,4.5176,3,284
+Pañales x 30,Papas 1 kg,0.0109,0.4411,4.5045,2,292
+Mermelada + Tomate 1 kg,Papas 1 kg,0.01,0.4391,4.4847,3,267
+Galletitas dulces + Tomate 1 kg,Papas 1 kg,0.0127,0.4391,4.4844,3,339
+Carne picada 1 kg + Papas 1 kg,Tomate 1 kg,0.0105,0.4705,4.4792,3,279
+Cebolla 1 kg + Tomate 1 kg,Papas 1 kg,0.0105,0.4384,4.4769,3,281
+Carne picada 1 kg + Tomate 1 kg,Papas 1 kg,0.0105,0.438,4.4729,3,279
+Cebolla 1 kg + Soda 2 L,Tomate 1 kg,0.0101,0.4686,4.4616,3,269
+Cebolla 1 kg + Tomate 1 kg,Soda 2 L,0.0101,0.4197,4.4438,3,269
+Pasta dental + Tomate 1 kg,Papas 1 kg,0.0104,0.4351,4.4429,3,278
+Shampoo + Tomate 1 kg,Papas 1 kg,0.0104,0.4337,4.4291,3,278
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Cebolla 1 kg,0.0105,0.3604,4.427,3,280
+Carbón 4 kg,Papas 1 kg,0.0166,0.4326,4.418,2,443
+Milanesas 1 kg,Cebolla 1 kg,0.0133,0.3594,4.4151,2,354
+"Aceite de girasol 1,5 L + Tomate 1 kg",Soda 2 L,0.01,0.4159,4.4039,3,267
+Carbón 4 kg + Chorizos 1 kg,Papas 1 kg,0.0138,0.4306,4.3971,3,369
+Carbón 4 kg + Tomate 1 kg,Papas 1 kg,0.0103,0.4275,4.3653,3,274
+Carbón 4 kg + Pan francés 1 kg,Papas 1 kg,0.0114,0.4262,4.3521,3,303
+Lechuga,Shampoo,0.0117,0.3448,4.3452,2,312
+Carbón 4 kg + Chorizos 1 kg,Cebolla 1 kg,0.0113,0.3512,4.3148,3,301
+Carbón 4 kg + Chorizos 1 kg,Shampoo,0.011,0.3419,4.3091,3,293
+Chorizos 1 kg + Tomate 1 kg,Shampoo,0.0105,0.3418,4.3086,3,281
+Chorizos 1 kg,Cebolla 1 kg,0.0172,0.3506,4.3077,2,459
+Chorizos 1 kg,Papas 1 kg,0.0207,0.4217,4.3065,2,552
+Chorizos 1 kg + Pan francés 1 kg,Manzana 1 kg,0.0115,0.3377,4.3035,3,307
+Chorizos 1 kg + Pan francés 1 kg,Cebolla 1 kg,0.0119,0.3498,4.2977,3,318
+Leche 1 L + Papas 1 kg,Tomate 1 kg,0.0155,0.4499,4.2831,3,413
+Carbón 4 kg + Chorizos 1 kg,Pasta dental,0.0111,0.3454,4.2805,3,296
+Lechuga,Cebolla 1 kg,0.0118,0.3481,4.2759,2,315
+Chorizos 1 kg,Shampoo,0.0166,0.3392,4.2751,2,444
+Chorizos 1 kg + Tomate 1 kg,Cebolla 1 kg,0.0107,0.3479,4.2743,3,286
+Chorizos 1 kg + Tomate 1 kg,Papas 1 kg,0.0129,0.4185,4.2738,3,344
+Pan francés 1 kg + Soda 2 L,Tomate 1 kg,0.017,0.4487,4.2719,3,455
+Pan francés 1 kg + Tomate 1 kg,Soda 2 L,0.017,0.4034,4.2713,3,455
+Soda 2 L + Tomate 1 kg,Papas 1 kg,0.0131,0.4182,4.2704,3,350
+Carbón 4 kg,Cebolla 1 kg,0.0133,0.3467,4.2589,2,355
+Banana 1 kg + Papas 1 kg,Tomate 1 kg,0.0118,0.4468,4.2538,3,315
+Milanesas 1 kg,Pollo entero,0.0125,0.3401,4.2525,2,335
+Milanesas 1 kg,Shampoo,0.0124,0.3371,4.2482,2,332
+Carbón 4 kg,Huevos x 12,0.0143,0.3721,4.2464,2,381
+Pañales x 30,Tomate 1 kg,0.0111,0.4456,4.2424,2,295
+Lechuga,Pollo entero,0.0115,0.3392,4.2415,2,307
+Papas fritas 150 g,"Gaseosa cola 2,25 L",0.0239,0.4747,4.2414,2,639
+Alfajor + Papas fritas 150 g,"Gaseosa cola 2,25 L",0.0102,0.4731,4.227,3,273
+Chorizos 1 kg + Pan francés 1 kg,Papas 1 kg,0.0141,0.4136,4.2242,3,376
+Carbón 4 kg,Shampoo,0.0128,0.335,4.2218,2,343
+Chorizos 1 kg,Manzana 1 kg,0.0162,0.3308,4.215,2,433
+Chorizos 1 kg + Tomate 1 kg,Huevos x 12,0.0114,0.3686,4.207,3,303
+Chorizos 1 kg + Pan francés 1 kg,Shampoo,0.0114,0.3333,4.2013,3,303
+Huevos x 12 + Tomate 1 kg,Soda 2 L,0.0115,0.3964,4.1972,3,306
+Lechuga,Pasta dental,0.0115,0.3381,4.1904,2,306
+Chorizos 1 kg + Tomate 1 kg,Pollo entero,0.0103,0.3345,4.183,3,275
+Chorizos 1 kg,Huevos x 12,0.0179,0.3659,4.1763,2,479
+Chorizos 1 kg,Pollo entero,0.0164,0.3338,4.1742,2,437
+Carbón 4 kg + Chorizos 1 kg,Pollo entero,0.0107,0.3337,4.1727,3,286
+Soda 2 L + Tomate 1 kg,Huevos x 12,0.0115,0.3656,4.1725,3,306
+Chorizos 1 kg + Soda 2 L,Papas 1 kg,0.0108,0.4082,4.1686,3,289
+Carbón 4 kg,Pollo entero,0.0128,0.333,4.1638,2,341
+Carbón 4 kg + Chorizos 1 kg,Huevos x 12,0.0117,0.3641,4.155,3,312
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Papas 1 kg,0.0118,0.4067,4.1533,3,316
+Carbón 4 kg,Pasta dental,0.0128,0.334,4.1391,2,342
+Alfajor,"Gaseosa cola 2,25 L",0.0253,0.4633,4.139,2,675
+Chorizos 1 kg + Pan francés 1 kg,Pasta dental,0.0114,0.3333,4.1311,3,303
+Lechuga,Té x 25,0.0113,0.3326,4.1296,2,301
+Chorizos 1 kg + Pan francés 1 kg,Pollo entero,0.0112,0.33,4.1266,3,300
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Huevos x 12,0.0105,0.3604,4.1128,3,280
+Chorizos 1 kg + Pan francés 1 kg,Té x 25,0.0113,0.3311,4.1114,3,301
+Milanesas 1 kg,Mermelada,0.012,0.3259,4.1075,2,321
+"Gaseosa cola 2,25 L + Pan francés 1 kg",Papas 1 kg,0.0102,0.4021,4.1061,3,271
+Galletitas dulces + Tomate 1 kg,Soda 2 L,0.0112,0.386,4.0875,3,298
+Huevos x 12 + Papas 1 kg,Soda 2 L,0.0105,0.3859,4.0862,3,279
+Huevos x 12 + Pan francés 1 kg,Tomate 1 kg,0.013,0.4291,4.0852,3,348
+Papas 1 kg + Tomate 1 kg,Soda 2 L,0.0131,0.3855,4.0817,3,350
+Chorizos 1 kg,Pasta dental,0.0161,0.3293,4.0806,2,431
+Leche 1 L + Tomate 1 kg,Papas 1 kg,0.0155,0.3994,4.079,3,413
+Banana 1 kg + Soda 2 L,Tomate 1 kg,0.0103,0.4281,4.0759,3,274
+Banana 1 kg + Tomate 1 kg,Soda 2 L,0.0103,0.3848,4.075,3,274
+Chorizos 1 kg + Pan francés 1 kg,Carne picada 1 kg,0.0114,0.3333,4.0725,3,303
+Milanesas 1 kg,Té x 25,0.0121,0.3279,4.0715,2,323
+Chorizos 1 kg + Pan francés 1 kg,"Aceite de girasol 1,5 L",0.0114,0.3333,4.0706,3,303
+Carbón 4 kg,Harina 1 kg,0.0128,0.335,4.07,2,343
+Carbón 4 kg,Manzana 1 kg,0.0122,0.3193,4.0691,2,327
+Huevos x 12 + Leche 1 L,Tomate 1 kg,0.0125,0.4268,4.0628,3,335
+Carbón 4 kg,Arroz 1 kg,0.013,0.3379,4.0612,2,346
+Carbón 4 kg + Chorizos 1 kg,Mermelada,0.0103,0.3221,4.0591,3,276
+Carbón 4 kg + Chorizos 1 kg,Té x 25,0.0105,0.3267,4.0567,3,280
+Chorizos 1 kg + Tomate 1 kg,"Aceite de girasol 1,5 L",0.0102,0.3321,4.0557,3,273
+Lechuga,Mermelada,0.0109,0.3215,4.0527,2,291
+Papas 1 kg + Tomate 1 kg,Pollo entero,0.011,0.3238,4.0485,3,294
+Lechuga,"Gaseosa cola 2,25 L",0.0154,0.453,4.0475,2,410
+Carbón 4 kg + Chorizos 1 kg,Manzana 1 kg,0.0102,0.3174,4.0442,3,272
+Chorizos 1 kg,Té x 25,0.016,0.3254,4.0407,2,426
+Carbón 4 kg,Té x 25,0.0125,0.3252,4.0377,2,333
+Milanesas 1 kg,Soda 2 L,0.014,0.3807,4.0314,2,375
+Chorizos 1 kg + Tomate 1 kg,Pasta dental,0.01,0.3248,4.0255,3,267
+Chorizos 1 kg + Tomate 1 kg,Arroz 1 kg,0.0103,0.3345,4.0211,3,275
+Chorizos 1 kg,Arroz 1 kg,0.0164,0.3338,4.0126,2,437
+Carbón 4 kg + Chorizos 1 kg,Harina 1 kg,0.0106,0.3302,4.0124,3,283
+Chocolate 100 g,"Gaseosa cola 2,25 L",0.0114,0.449,4.0118,2,304
+Carbón 4 kg + Chorizos 1 kg,"Aceite de girasol 1,5 L",0.0105,0.3279,4.0041,3,281
+Milanesas 1 kg,Pasta dental,0.0119,0.3228,4.0011,2,318
+Chorizos 1 kg,Mermelada,0.0155,0.317,3.9959,2,415
+Chorizos 1 kg,"Aceite de girasol 1,5 L",0.016,0.327,3.9929,2,428
+Lechuga,Harina 1 kg,0.0111,0.3282,3.9876,2,297
+Milanesas 1 kg,Harina 1 kg,0.0121,0.3269,3.9721,2,322
+Chorizos 1 kg + Pan francés 1 kg,Harina 1 kg,0.0111,0.3267,3.97,3,297
+Carbón 4 kg + Chorizos 1 kg,Arroz 1 kg,0.0106,0.3302,3.9691,3,283
+Chorizos 1 kg + Pan francés 1 kg,Huevos x 12,0.0118,0.3476,3.9676,3,316
+Lechuga,Manzana 1 kg,0.0105,0.3105,3.9564,2,281
+Pan francés 1 kg + Papas 1 kg,Tomate 1 kg,0.0138,0.4155,3.9561,3,369
+Chorizos 1 kg + Pan francés 1 kg,Arroz 1 kg,0.0112,0.3289,3.9536,3,299
+Carbón 4 kg,Mermelada,0.012,0.3135,3.951,2,321
+Soda 2 L + Tomate 1 kg,Cebolla 1 kg,0.0101,0.3214,3.9482,3,269
+Pan francés 1 kg + Pollo entero,Tomate 1 kg,0.0116,0.4144,3.9456,3,310
+Lechuga,Arroz 1 kg,0.0111,0.3282,3.9445,2,297
+Chorizos 1 kg,Carne picada 1 kg,0.0158,0.3224,3.9387,2,422
+Cebolla 1 kg + Pan francés 1 kg,Soda 2 L,0.0105,0.3717,3.9359,3,281
+Galletitas dulces + Pan francés 1 kg,Tomate 1 kg,0.0121,0.4127,3.9294,3,324
+Pan francés 1 kg + Pasta dental,Tomate 1 kg,0.0115,0.4126,3.9284,3,307
+Banana 1 kg + Pan francés 1 kg,Soda 2 L,0.0116,0.3695,3.9125,3,310
+Carbón 4 kg + Chorizos 1 kg,Carne picada 1 kg,0.0103,0.3197,3.9061,3,274
+Papas 1 kg + Tomate 1 kg,Arroz 1 kg,0.0111,0.3249,3.905,3,295
+Chorizos 1 kg + Pan francés 1 kg,Jugo en polvo,0.0107,0.3135,3.9038,3,285
+Yogur bebible 1 L,Banana 1 kg,0.0133,0.4191,3.8985,2,355
+Soda 2 L + Tomate 1 kg,"Aceite de girasol 1,5 L",0.01,0.319,3.8955,3,267
+Leche 1 L + Shampoo,Tomate 1 kg,0.0111,0.4092,3.8953,3,295
+Leche 1 L + Soda 2 L,Tomate 1 kg,0.0133,0.4087,3.8912,3,356
+Chorizos 1 kg + Pan francés 1 kg,Mermelada,0.0105,0.308,3.8824,3,280
+Chorizos 1 kg,Jugo en polvo,0.0153,0.3117,3.8808,2,408
+Chorizos 1 kg,Harina 1 kg,0.0157,0.3193,3.88,2,418
+Cebolla 1 kg + Pan francés 1 kg,Tomate 1 kg,0.0115,0.4074,3.8787,3,308
+Carbón 4 kg,"Aceite de girasol 1,5 L",0.0122,0.3174,3.8758,2,325
+Papas 1 kg + Tomate 1 kg,Shampoo,0.0104,0.3062,3.8589,3,278
+Milanesas 1 kg,Carne picada 1 kg,0.0117,0.3157,3.8575,2,311
+"Aceite de girasol 1,5 L + Leche 1 L",Tomate 1 kg,0.0112,0.4051,3.8572,3,299
+Carbón 4 kg,Carne picada 1 kg,0.0121,0.3154,3.8537,2,323
+Pan francés 1 kg + Shampoo,Tomate 1 kg,0.0113,0.4029,3.8362,3,301
+Milanesas 1 kg,Jugo en polvo,0.0114,0.3076,3.8301,2,303
+Papas 1 kg + Tomate 1 kg,Harina 1 kg,0.0107,0.315,3.8272,3,286
+Huevos x 12 + Leche 1 L,Papas 1 kg,0.011,0.3745,3.8247,3,294
+Papas 1 kg + Tomate 1 kg,"Aceite de girasol 1,5 L",0.0106,0.3128,3.8196,3,284
+Milanesas 1 kg,Arroz 1 kg,0.0117,0.3178,3.8194,2,313
+Lechuga,"Aceite de girasol 1,5 L",0.0106,0.3127,3.8187,2,283
+Milanesas 1 kg,"Aceite de girasol 1,5 L",0.0115,0.3117,3.8061,2,307
+Milanesas 1 kg,Manzana 1 kg,0.011,0.2985,3.8033,2,294
+Jugo en polvo + Leche 1 L,Tomate 1 kg,0.0103,0.3994,3.8026,3,274
+Papas 1 kg + Tomate 1 kg,Cebolla 1 kg,0.0105,0.3095,3.8018,3,281
+Papas 1 kg + Tomate 1 kg,Pasta dental,0.0104,0.3062,3.7944,3,278
+Carbón 4 kg,Jugo en polvo,0.0117,0.3047,3.7937,2,312
+Carne picada 1 kg + Pan francés 1 kg,Tomate 1 kg,0.0109,0.397,3.7796,3,291
+Banana 1 kg + Pan francés 1 kg,Tomate 1 kg,0.0124,0.3957,3.7673,3,332
+Chicles,"Gaseosa cola 2,25 L",0.0106,0.4215,3.7659,2,282
+Galletitas dulces + Papas 1 kg,Banana 1 kg,0.0105,0.4038,3.7556,3,279
+Leche 1 L + Pasta dental,Tomate 1 kg,0.0106,0.3944,3.7549,3,282
+Papas 1 kg + Tomate 1 kg,Carne picada 1 kg,0.0105,0.3073,3.754,3,279
+Agua mineral 2 L + Pan francés 1 kg,Tomate 1 kg,0.0107,0.3942,3.7528,3,285
+Arroz 1 kg + Pan francés 1 kg,Tomate 1 kg,0.0109,0.3941,3.7516,3,292
+Lechuga,Carne picada 1 kg,0.0104,0.3061,3.7395,2,277
+Arroz 1 kg + Leche 1 L,Tomate 1 kg,0.0106,0.3923,3.7345,3,284
+Carne picada 1 kg + Leche 1 L,Tomate 1 kg,0.0109,0.3917,3.7287,3,291
+Pan francés 1 kg + Papas 1 kg,Soda 2 L,0.0117,0.3514,3.7205,3,312
+Papas 1 kg + Tomate 1 kg,Mermelada,0.01,0.2941,3.7062,3,267
+Papas 1 kg + Tomate 1 kg,Jugo en polvo,0.0101,0.2974,3.7024,3,270
+Leche 1 L + Tomate 1 kg,Huevos x 12,0.0125,0.324,3.6976,3,335
+Bizcochos,Azúcar 1 kg,0.0358,0.4108,3.6957,2,955
+Azúcar 1 kg,Bizcochos,0.0358,0.3219,3.6957,2,955
+Lechuga,Jugo en polvo,0.01,0.2961,3.6872,2,268
+Manzana 1 kg + Pan francés 1 kg,Tomate 1 kg,0.0111,0.3871,3.6857,3,295
+Huevos x 12 + Pan francés 1 kg,Soda 2 L,0.0106,0.3477,3.682,3,282
+Azúcar 1 kg + Yerba mate 1 kg,Bizcochos,0.0303,0.3204,3.6789,3,810
+"Aceite de girasol 1,5 L + Pan francés 1 kg",Tomate 1 kg,0.0114,0.3863,3.6775,3,304
+Bizcochos,Yerba mate 1 kg,0.056,0.6434,3.6671,2,1496
+Yerba mate 1 kg,Bizcochos,0.056,0.3194,3.6671,2,1496
+Azúcar 1 kg + Galletitas de agua,Bizcochos,0.013,0.3189,3.6615,3,346
+Galletitas dulces + Pan francés 1 kg,Soda 2 L,0.0102,0.3452,3.6556,3,271
+Leche 1 L + Papas 1 kg,Huevos x 12,0.011,0.3203,3.6551,3,294
+Milanesas 1 kg + Papas 1 kg,Banana 1 kg,0.0107,0.3929,3.6541,3,286
+Leche 1 L + Tomate 1 kg,Soda 2 L,0.0133,0.3443,3.6457,3,356
+Mermelada + Pan francés 1 kg,Tomate 1 kg,0.0101,0.3819,3.6358,3,270
+Jugo en polvo + Pan francés 1 kg,Tomate 1 kg,0.0102,0.3818,3.635,3,273
+Galletitas de agua + Yerba mate 1 kg,Bizcochos,0.0204,0.3165,3.6335,3,544
+Leche 1 L + Pollo entero,Tomate 1 kg,0.0105,0.3815,3.6317,3,280
+Soda 2 L + Tomate 1 kg,"Gaseosa cola 2,25 L",0.0127,0.4062,3.6291,3,340
+Milanesas 1 kg,Banana 1 kg,0.0143,0.3878,3.6072,2,382
+Leche 1 L + Manzana 1 kg,Tomate 1 kg,0.01,0.3787,3.6056,3,267
+Harina 1 kg + Pan francés 1 kg,Tomate 1 kg,0.0104,0.3784,3.6026,3,277
+Leche 1 L + Tomate 1 kg,Shampoo,0.0111,0.2853,3.5959,3,295
+Bizcochos,Galletitas de agua,0.0236,0.271,3.5898,2,630
+Galletitas de agua,Bizcochos,0.0236,0.3127,3.5898,2,630
+Cebolla 1 kg + Leche 1 L,Tomate 1 kg,0.0108,0.3731,3.5516,3,288
+Leche 1 L + Tomate 1 kg,"Aceite de girasol 1,5 L",0.0112,0.2892,3.5313,3,299
+Pan francés 1 kg + Tomate 1 kg,Huevos x 12,0.013,0.3085,3.521,3,348
+Prepizza + Queso cremoso 1 kg,"Gaseosa cola 2,25 L",0.0103,0.3904,3.4877,3,276
+Prepizza,"Gaseosa cola 2,25 L",0.017,0.3895,3.4799,2,453
+Pan francés 1 kg + Tomate 1 kg,"Gaseosa cola 2,25 L",0.0164,0.3892,3.477,3,439
+Leche 1 L + Tomate 1 kg,Carne picada 1 kg,0.0109,0.2814,3.4384,3,291
+Chorizos 1 kg + Pan francés 1 kg,Banana 1 kg,0.0126,0.3696,3.4381,3,336
+Pan francés 1 kg + Tomate 1 kg,Pollo entero,0.0116,0.2748,3.4362,3,310
+Pan francés 1 kg + Soda 2 L,"Gaseosa cola 2,25 L",0.0146,0.3846,3.4362,3,390
+Chorizos 1 kg + Tomate 1 kg,Banana 1 kg,0.0114,0.3686,3.4286,3,303
+Lavandina 1 L,Tomate 1 kg,0.011,0.3599,3.4259,2,294
+Leche 1 L + Tomate 1 kg,Cebolla 1 kg,0.0108,0.2785,3.4217,3,288
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Banana 1 kg,0.0107,0.3668,3.4117,3,285
+Pan francés 1 kg + Soda 2 L,Cebolla 1 kg,0.0105,0.2771,3.4044,3,281
+Pan francés 1 kg + Té x 25,Tomate 1 kg,0.01,0.3569,3.3974,3,268
+Chorizos 1 kg,Banana 1 kg,0.0179,0.3652,3.3965,2,478
+Leche 1 L + Tomate 1 kg,Pollo entero,0.0105,0.2708,3.3859,3,280
+Banana 1 kg + Pan francés 1 kg,Papas 1 kg,0.0104,0.3313,3.3838,3,278
+Leche 1 L + Tomate 1 kg,Pasta dental,0.0106,0.2727,3.38,3,282
+Leche 1 L + Manteca 200 g,Facturas x 6,0.0161,0.5006,3.3779,3,429
+Pan francés 1 kg + Tomate 1 kg,Pasta dental,0.0115,0.2722,3.373,3,307
+Manteca 200 g,Facturas x 6,0.0273,0.499,3.3671,2,729
+Pan francés 1 kg + Tomate 1 kg,Shampoo,0.0113,0.2668,3.3633,3,301
+Pan francés 1 kg + Tomate 1 kg,Cebolla 1 kg,0.0115,0.273,3.3544,3,308
+Carbón 4 kg,Banana 1 kg,0.0138,0.3604,3.3518,2,369
+Galletitas dulces + Tomate 1 kg,Banana 1 kg,0.0104,0.3601,3.3495,3,278
+Lechuga,Agua mineral 2 L,0.0115,0.3403,3.3487,2,308
+Pan francés 1 kg + Tomate 1 kg,Papas 1 kg,0.0138,0.3271,3.3407,3,369
+Pan francés 1 kg + Tomate 1 kg,Manzana 1 kg,0.0111,0.2615,3.3324,3,295
+Manteca 200 g + Pan francés 1 kg,Facturas x 6,0.0202,0.4931,3.3276,3,538
+Milanesas 1 kg,Agua mineral 2 L,0.0125,0.3381,3.3265,2,333
+Banana 1 kg + Papas 1 kg,Galletitas dulces,0.0105,0.3957,3.3138,3,279
+Carbón 4 kg + Chorizos 1 kg,Banana 1 kg,0.0114,0.3559,3.3103,3,305
+Tomate 1 kg,Papas 1 kg,0.034,0.3238,3.307,2,908
+Papas 1 kg,Tomate 1 kg,0.034,0.3474,3.307,2,908
+Leche 1 L + Tomate 1 kg,Arroz 1 kg,0.0106,0.2747,3.3013,3,284
+Leche 1 L + Tomate 1 kg,Jugo en polvo,0.0103,0.265,3.2994,3,274
+Pan francés 1 kg + Tomate 1 kg,"Aceite de girasol 1,5 L",0.0114,0.2695,3.2911,3,304
+Leche 1 L + Tomate 1 kg,Manzana 1 kg,0.01,0.2582,3.2903,3,267
+Lechuga,Banana 1 kg,0.012,0.3536,3.2889,2,320
+Leche 1 L + Soda 2 L,Papas 1 kg,0.0105,0.3215,3.2829,3,280
+Banana 1 kg + Tomate 1 kg,Galletitas dulces,0.0104,0.3904,3.2695,3,278
+Banana 1 kg + Leche 1 L,Galletitas dulces,0.0152,0.3887,3.2551,3,407
+Dulce de leche 400 g + Pan francés 1 kg,Facturas x 6,0.0196,0.4816,3.2497,3,523
+Milanesas 1 kg + Papas 1 kg,Galletitas dulces,0.0106,0.3874,3.2436,3,282
+Leche 1 L + Papas 1 kg,Banana 1 kg,0.0119,0.3475,3.2322,3,319
+Leche 1 L + Papas 1 kg,Soda 2 L,0.0105,0.305,3.2298,3,280
+Carbón 4 kg,Agua mineral 2 L,0.0126,0.3281,3.2286,2,336
+Papas 1 kg + Tomate 1 kg,Banana 1 kg,0.0118,0.3469,3.2268,3,315
+Milanesas 1 kg,Galletitas dulces,0.0141,0.3817,3.1964,2,376
+Banana 1 kg + Galletitas dulces,Papas 1 kg,0.0105,0.3124,3.1906,3,279
+Pan francés 1 kg + Soda 2 L,Huevos x 12,0.0106,0.2781,3.174,3,282
+Dulce de leche 400 g,Facturas x 6,0.025,0.4697,3.1696,2,667
+Carbón 4 kg + Chorizos 1 kg,Agua mineral 2 L,0.0103,0.3221,3.1689,3,276
+Soda 2 L,Tomate 1 kg,0.0314,0.332,3.1609,2,837
+Tomate 1 kg,Soda 2 L,0.0314,0.2985,3.1609,2,837
+Huevos x 12,Papas 1 kg,0.0271,0.3091,3.1567,2,723
+Papas 1 kg,Huevos x 12,0.0271,0.2766,3.1567,2,723
+Pan francés 1 kg + Tomate 1 kg,Carne picada 1 kg,0.0109,0.258,3.1518,3,291
+Galletitas dulces + Leche 1 L,Banana 1 kg,0.0152,0.338,3.1442,3,407
+Pan francés 1 kg + Soda 2 L,Papas 1 kg,0.0117,0.3077,3.1423,3,312
+Huevos x 12,Tomate 1 kg,0.0289,0.3301,3.1422,2,772
+Tomate 1 kg,Huevos x 12,0.0289,0.2753,3.1422,2,772
+Chorizos 1 kg,Agua mineral 2 L,0.0156,0.3186,3.1346,2,417
+Papas 1 kg + Tomate 1 kg,Galletitas dulces,0.0127,0.3733,3.1263,3,339
+Banana 1 kg + Leche 1 L,Papas 1 kg,0.0119,0.3047,3.1115,3,319
+Pan francés 1 kg + Tomate 1 kg,Arroz 1 kg,0.0109,0.2589,3.1114,3,292
+Leche 1 L + Soda 2 L,Banana 1 kg,0.0108,0.3318,3.0862,3,289
+Soda 2 L + Tomate 1 kg,Banana 1 kg,0.0103,0.3274,3.0449,3,274
+Dulce de leche 400 g + Leche 1 L,Facturas x 6,0.0134,0.4503,3.0387,3,358
+Carbón 4 kg,Galletitas dulces,0.0139,0.3623,3.0338,2,371
+Chorizos 1 kg + Pan francés 1 kg,Agua mineral 2 L,0.0105,0.308,3.0309,3,280
+Banana 1 kg + Leche 1 L,Tomate 1 kg,0.0124,0.3152,3.0007,3,330
+Soda 2 L + Tomate 1 kg,Galletitas dulces,0.0112,0.356,2.9813,3,298
+Carbón 4 kg + Chorizos 1 kg,Galletitas dulces,0.0114,0.3547,2.9703,3,304
+Leche 1 L + Tomate 1 kg,Banana 1 kg,0.0124,0.3191,2.9685,3,330
+Chorizos 1 kg + Tomate 1 kg,Galletitas dulces,0.0109,0.354,2.9644,3,291
+Banana 1 kg + Galletitas dulces,Tomate 1 kg,0.0104,0.3113,2.9638,3,278
+Chorizos 1 kg,Galletitas dulces,0.0173,0.3529,2.9554,2,462
+Leche 1 L + Tomate 1 kg,Galletitas dulces,0.0135,0.3491,2.9235,3,361
+Banana 1 kg + Leche 1 L,Soda 2 L,0.0108,0.276,2.9229,3,289
+Lechuga,Galletitas dulces,0.0118,0.3481,2.9146,2,315
+Pan francés 1 kg + Papas 1 kg,Banana 1 kg,0.0104,0.3131,2.9119,3,278
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Galletitas dulces,0.0101,0.3462,2.899,3,269
+Shampoo,Tomate 1 kg,0.024,0.3026,2.8813,2,641
+Pollo entero,Tomate 1 kg,0.0242,0.3021,2.8762,2,645
+Chorizos 1 kg + Pan francés 1 kg,Galletitas dulces,0.0117,0.3421,2.8649,3,311
+Galletitas dulces + Leche 1 L,Tomate 1 kg,0.0135,0.2998,2.8545,3,361
+Soda 2 L,Papas 1 kg,0.0264,0.2793,2.8518,2,704
+Papas 1 kg,Soda 2 L,0.0264,0.2693,2.8518,2,704
+Pan francés 1 kg + Soda 2 L,Banana 1 kg,0.0116,0.3057,2.8436,3,310
+Pasta dental,Tomate 1 kg,0.0239,0.2967,2.8243,2,639
+Cebolla 1 kg,Tomate 1 kg,0.024,0.295,2.8083,2,641
+Huevos x 12,Soda 2 L,0.0232,0.2642,2.7978,2,618
+Cebolla 1 kg,Soda 2 L,0.0215,0.2642,2.7971,2,574
+"Aceite de girasol 1,5 L",Tomate 1 kg,0.024,0.2937,2.796,2,642
+Manzana 1 kg,Tomate 1 kg,0.023,0.2931,2.7902,2,614
+Leche 1 L + Papas 1 kg,Galletitas dulces,0.0114,0.3322,2.7821,3,305
+Carne picada 1 kg,Tomate 1 kg,0.0239,0.2915,2.7755,2,637
+Carne picada 1 kg,Papas 1 kg,0.0222,0.2714,2.7716,2,593
+Cebolla 1 kg,Papas 1 kg,0.022,0.2701,2.7587,2,587
+Arroz 1 kg,Tomate 1 kg,0.024,0.2882,2.7434,2,640
+Pan francés 1 kg + Tomate 1 kg,Banana 1 kg,0.0124,0.2943,2.7376,3,332
+Mermelada,Tomate 1 kg,0.0228,0.2871,2.7329,2,608
+Pan francés 1 kg + Papas 1 kg,"Gaseosa cola 2,25 L",0.0102,0.3052,2.7265,3,271
+Arroz 1 kg,Papas 1 kg,0.0221,0.2656,2.7129,2,590
+Carne picada 1 kg,Soda 2 L,0.0209,0.2558,2.7091,2,559
+Mermelada,Papas 1 kg,0.021,0.2644,2.7001,2,560
+Jugo en polvo,Tomate 1 kg,0.0228,0.2836,2.6998,2,608
+Harina 1 kg,Papas 1 kg,0.0217,0.264,2.696,2,580
+Pasta dental,Papas 1 kg,0.0213,0.2637,2.6929,2,568
+Shampoo,Papas 1 kg,0.0208,0.262,2.676,2,555
+Té x 25,Papas 1 kg,0.0211,0.2614,2.6695,2,562
+Leche 1 L + Pan francés 1 kg,Facturas x 6,0.0545,0.3948,2.6641,3,1456
+Jugo en polvo,Papas 1 kg,0.0209,0.2607,2.6626,2,559
+Harina 1 kg,Tomate 1 kg,0.023,0.2795,2.6607,2,614
+Pollo entero,Papas 1 kg,0.0208,0.2604,2.6595,2,556
+Harina 1 kg,Soda 2 L,0.0206,0.2508,2.6557,2,551
+Té x 25,Tomate 1 kg,0.0224,0.2781,2.648,2,598
+"Aceite de girasol 1,5 L",Papas 1 kg,0.0211,0.258,2.6348,2,564
+Banana 1 kg,Galletitas dulces,0.0335,0.3111,2.6054,2,893
+Galletitas dulces,Banana 1 kg,0.0335,0.2801,2.6054,2,893
+Leche 1 L + Soda 2 L,Galletitas dulces,0.0102,0.3111,2.6053,3,271
+Manzana 1 kg,Papas 1 kg,0.02,0.2544,2.5982,2,533
+Galletitas dulces + Leche 1 L,Papas 1 kg,0.0114,0.2533,2.587,3,305
+Papas 1 kg,Banana 1 kg,0.0264,0.2697,2.5086,2,705
+Pan francés 1 kg + Tomate 1 kg,Agua mineral 2 L,0.0107,0.2527,2.4861,3,285
+Dulce de leche 400 g + Facturas x 6,Pan francés 1 kg,0.0196,0.7841,2.4266,3,523
+Pan francés 1 kg + Tomate 1 kg,Galletitas dulces,0.0121,0.2872,2.4052,3,324
+Dulce de leche 400 g + Leche 1 L,Pan francés 1 kg,0.0231,0.7748,2.3979,3,616
+Café instantáneo,Pan francés 1 kg,0.0166,0.7664,2.3719,2,443
+Dulce de leche 400 g,Pan francés 1 kg,0.0407,0.7648,2.3668,2,1086
+Agua mineral 2 L,"Gaseosa cola 2,25 L",0.0269,0.2647,2.3644,2,718
+Tomate 1 kg,Banana 1 kg,0.0267,0.2539,2.3618,2,712
+Soda 2 L,Banana 1 kg,0.024,0.2539,2.3613,2,640
+Manteca 200 g,Pan francés 1 kg,0.0409,0.7467,2.311,2,1091
+Tomate 1 kg,Galletitas dulces,0.0289,0.2753,2.3054,2,772
+Leche 1 L + Manteca 200 g,Pan francés 1 kg,0.0239,0.7445,2.3039,3,638
+Pañales x 30,Leche 1 L,0.0147,0.5937,2.3001,2,393
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Pan francés 1 kg,0.0216,0.7413,2.2942,3,576
+Facturas x 6 + Leche 1 L,Pan francés 1 kg,0.0545,0.7395,2.2884,3,1456
+Facturas x 6 + Manteca 200 g,Pan francés 1 kg,0.0202,0.738,2.2839,3,538
+Facturas x 6 + Manteca 200 g,Leche 1 L,0.0161,0.5885,2.28,3,429
+"Carbón 4 kg + Gaseosa cola 2,25 L",Pan francés 1 kg,0.0169,0.7365,2.2792,3,450
+Manteca 200 g,Leche 1 L,0.0321,0.5866,2.2727,2,857
+Soda 2 L,"Gaseosa cola 2,25 L",0.024,0.2543,2.2716,2,641
+Manteca 200 g + Pan francés 1 kg,Leche 1 L,0.0239,0.5848,2.2657,3,638
+Pañales x 30 + Toallitas húmedas,Leche 1 L,0.0103,0.5811,2.2513,3,276
+Café instantáneo,Leche 1 L,0.0125,0.5779,2.2389,2,334
+Pan francés 1 kg + Soda 2 L,Galletitas dulces,0.0102,0.2673,2.2379,3,271
+Toallitas húmedas,Leche 1 L,0.0115,0.5749,2.2274,2,307
+Carbón 4 kg + Lechuga,Pan francés 1 kg,0.0114,0.7187,2.2241,3,304
+Facturas x 6 + Pan francés 1 kg,Leche 1 L,0.0545,0.5739,2.2236,3,1456
+Carne picada 1 kg + Chorizos 1 kg,Pan francés 1 kg,0.0114,0.718,2.222,3,303
+Carbón 4 kg + Tomate 1 kg,Pan francés 1 kg,0.0172,0.7176,2.2209,3,460
+Papas 1 kg,Galletitas dulces,0.0259,0.2643,2.2135,2,691
+Chorizos 1 kg + Soda 2 L,Pan francés 1 kg,0.019,0.7147,2.2118,3,506
+"Gaseosa cola 2,25 L + Lechuga",Pan francés 1 kg,0.011,0.7146,2.2116,3,293
+Chorizos 1 kg + Tomate 1 kg,Pan francés 1 kg,0.022,0.7141,2.21,3,587
+Chorizos 1 kg + Lechuga,Pan francés 1 kg,0.0149,0.714,2.2097,3,397
+Carbón 4 kg + Chorizos 1 kg,Pan francés 1 kg,0.0229,0.7118,2.2028,3,610
+Chorizos 1 kg + Harina 1 kg,Pan francés 1 kg,0.0111,0.7105,2.1989,3,297
+Dulce de leche 400 g + Pan francés 1 kg,Leche 1 L,0.0231,0.5672,2.1977,3,616
+Chorizos 1 kg + Manzana 1 kg,Pan francés 1 kg,0.0115,0.709,2.1942,3,307
+"Aceite de girasol 1,5 L + Chorizos 1 kg",Pan francés 1 kg,0.0114,0.7079,2.1909,3,303
+Chorizos 1 kg + Té x 25,Pan francés 1 kg,0.0113,0.7066,2.1866,3,301
+Chorizos 1 kg + Pasta dental,Pan francés 1 kg,0.0114,0.703,2.1756,3,303
+Banana 1 kg + Chorizos 1 kg,Pan francés 1 kg,0.0126,0.7029,2.1754,3,336
+Carbón 4 kg + Soda 2 L,Pan francés 1 kg,0.0152,0.7019,2.1722,3,405
+Dulce de leche 400 g,Leche 1 L,0.0298,0.5599,2.1691,2,795
+Chorizos 1 kg + Jugo en polvo,Pan francés 1 kg,0.0107,0.6985,2.1617,3,285
+Chorizos 1 kg,Pan francés 1 kg,0.0341,0.6944,2.149,2,909
+Carbón 4 kg,Pan francés 1 kg,0.0266,0.6943,2.1488,2,711
+Cebolla 1 kg + Chorizos 1 kg,Pan francés 1 kg,0.0119,0.6928,2.144,3,318
+Chorizos 1 kg + Leche 1 L,Pan francés 1 kg,0.0151,0.6924,2.1429,3,403
+Chorizos 1 kg + Pollo entero,Pan francés 1 kg,0.0112,0.6865,2.1245,3,300
+Arroz 1 kg + Chorizos 1 kg,Pan francés 1 kg,0.0112,0.6842,2.1174,3,299
+Carbón 4 kg + Papas 1 kg,Pan francés 1 kg,0.0114,0.684,2.1167,3,303
+Chorizos 1 kg + Shampoo,Pan francés 1 kg,0.0114,0.6824,2.1119,3,303
+Chorizos 1 kg + Papas 1 kg,Pan francés 1 kg,0.0141,0.6812,2.108,3,376
+Chorizos 1 kg + Mermelada,Pan francés 1 kg,0.0105,0.6747,2.088,3,280
+Chorizos 1 kg + Galletitas dulces,Pan francés 1 kg,0.0117,0.6732,2.0832,3,311
+Dulce de leche 400 g + Facturas x 6,Leche 1 L,0.0134,0.5367,2.0795,3,358
+Agua mineral 2 L + Chorizos 1 kg,Pan francés 1 kg,0.0105,0.6715,2.078,3,280
+Carbón 4 kg + Leche 1 L,Pan francés 1 kg,0.0105,0.6612,2.0462,3,281
+Chorizos 1 kg + Huevos x 12,Pan francés 1 kg,0.0118,0.6597,2.0416,3,316
+Facturas x 6,Pan francés 1 kg,0.095,0.6413,1.9847,2,2537
+Pan francés 1 kg,Facturas x 6,0.095,0.2941,1.9847,2,2537
+"Gaseosa cola 2,25 L + Tomate 1 kg",Pan francés 1 kg,0.0164,0.6344,1.9633,3,439
+Yogur bebible 1 L,Leche 1 L,0.0158,0.4994,1.9349,2,423
+Facturas x 6,Leche 1 L,0.0738,0.4977,1.9284,2,1969
+Leche 1 L,Facturas x 6,0.0738,0.2858,1.9284,2,1969
+Lechuga + Soda 2 L,Pan francés 1 kg,0.0105,0.6208,1.9213,3,280
+Galletitas dulces + Pan francés 1 kg,Leche 1 L,0.0146,0.4955,1.92,3,389
+Mortadela 200 g,Pan francés 1 kg,0.0162,0.611,1.891,2,432
+Pan francés 1 kg + Pollo entero,Leche 1 L,0.0137,0.488,1.8906,3,365
+Cebolla 1 kg + Pan francés 1 kg,Leche 1 L,0.0138,0.4868,1.886,3,368
+"Gaseosa cola 2,25 L + Soda 2 L",Pan francés 1 kg,0.0146,0.6084,1.8829,3,390
+Carne picada 1 kg + Pan francés 1 kg,Leche 1 L,0.0133,0.4857,1.8817,3,356
+Jamón cocido 200 g,Pan francés 1 kg,0.0328,0.5932,1.8358,2,875
+Jamón cocido 200 g + Queso cremoso 1 kg,Pan francés 1 kg,0.0152,0.5901,1.8262,3,406
+Agua mineral 2 L + Pan francés 1 kg,Leche 1 L,0.0127,0.4703,1.822,3,340
+"Gaseosa cola 2,25 L + Leche 1 L",Pan francés 1 kg,0.0107,0.5873,1.8174,3,286
+Pan francés 1 kg + Tomate 1 kg,Leche 1 L,0.0198,0.469,1.817,3,529
+Galletitas dulces + Tomate 1 kg,Leche 1 L,0.0135,0.4676,1.8118,3,361
+"Aceite de girasol 1,5 L + Tomate 1 kg",Leche 1 L,0.0112,0.4657,1.8045,3,299
+Pan francés 1 kg + Pasta dental,Leche 1 L,0.0129,0.4637,1.7966,3,345
+Banana 1 kg + Pan francés 1 kg,Leche 1 L,0.0146,0.4636,1.7964,3,389
+Banana 1 kg + Tomate 1 kg,Leche 1 L,0.0124,0.4635,1.7957,3,330
+Shampoo + Tomate 1 kg,Leche 1 L,0.0111,0.4602,1.7831,3,295
+Salame 200 g,Pan francés 1 kg,0.0156,0.576,1.7825,2,417
+Pan francés 1 kg + Shampoo,Leche 1 L,0.0128,0.4592,1.779,3,343
+Jugo en polvo + Pan francés 1 kg,Leche 1 L,0.0122,0.4573,1.772,3,327
+Carne picada 1 kg + Tomate 1 kg,Leche 1 L,0.0109,0.4568,1.77,3,291
+Manzana 1 kg + Pan francés 1 kg,Leche 1 L,0.013,0.4567,1.7694,3,348
+Chorizos 1 kg + Tomate 1 kg,Leche 1 L,0.014,0.4562,1.7675,3,375
+Pan francés 1 kg + Papas 1 kg,Leche 1 L,0.0152,0.4561,1.7671,3,405
+Banana 1 kg + Galletitas dulces,Leche 1 L,0.0152,0.4558,1.7658,3,407
+Huevos x 12 + Pan francés 1 kg,Leche 1 L,0.0138,0.455,1.7629,3,369
+Papas 1 kg + Tomate 1 kg,Leche 1 L,0.0155,0.4548,1.7623,3,413
+Banana 1 kg + Papas 1 kg,Leche 1 L,0.0119,0.4525,1.7531,3,319
+Banana 1 kg + Soda 2 L,Leche 1 L,0.0108,0.4516,1.7496,3,289
+Arroz 1 kg + Pan francés 1 kg,Leche 1 L,0.0125,0.4507,1.7464,3,334
+Jugo en polvo + Tomate 1 kg,Leche 1 L,0.0103,0.4507,1.7461,3,274
+Harina 1 kg + Pan francés 1 kg,Leche 1 L,0.0123,0.4495,1.7414,3,329
+Cebolla 1 kg + Tomate 1 kg,Leche 1 L,0.0108,0.4493,1.7408,3,288
+Lechuga + Tomate 1 kg,Pan francés 1 kg,0.0125,0.5625,1.7408,3,333
+"Aceite de girasol 1,5 L + Pan francés 1 kg",Leche 1 L,0.0132,0.4473,1.7329,3,352
+Lechuga,Pan francés 1 kg,0.0189,0.5569,1.7235,2,504
+Chorizos 1 kg,Leche 1 L,0.0218,0.4446,1.7226,2,582
+Arroz 1 kg + Tomate 1 kg,Leche 1 L,0.0106,0.4438,1.7193,3,284
+Chorizos 1 kg + Pan francés 1 kg,Leche 1 L,0.0151,0.4433,1.7177,3,403
+Pan francés 1 kg + Soda 2 L,Leche 1 L,0.0168,0.4418,1.7118,3,448
+Galletitas dulces + Papas 1 kg,Leche 1 L,0.0114,0.4414,1.7101,3,305
+Pasta dental + Tomate 1 kg,Leche 1 L,0.0106,0.4413,1.7099,3,282
+Mermelada + Pan francés 1 kg,Leche 1 L,0.0115,0.4356,1.6879,3,308
+Manzana 1 kg + Tomate 1 kg,Leche 1 L,0.01,0.4349,1.6848,3,267
+Soda 2 L + Tomate 1 kg,Pan francés 1 kg,0.017,0.5436,1.6823,3,455
+Pollo entero + Tomate 1 kg,Leche 1 L,0.0105,0.4341,1.6819,3,280
+Huevos x 12 + Tomate 1 kg,Leche 1 L,0.0125,0.4339,1.6813,3,335
+"Gaseosa cola 2,25 L + Papas 1 kg",Pan francés 1 kg,0.0102,0.5409,1.674,3,271
+Galletitas dulces + Soda 2 L,Leche 1 L,0.0102,0.4315,1.6719,3,271
+Milanesas 1 kg + Papas 1 kg,Leche 1 L,0.0117,0.4299,1.6658,3,313
+Leche 1 L,Pan francés 1 kg,0.1382,0.5353,1.6565,2,3688
+Pan francés 1 kg,Leche 1 L,0.1382,0.4275,1.6565,2,3688
+Lechuga,Leche 1 L,0.0145,0.4265,1.6525,2,386
+Soda 2 L + Tomate 1 kg,Leche 1 L,0.0133,0.4253,1.6479,3,356
+Chorizos 1 kg + Soda 2 L,Leche 1 L,0.0113,0.4251,1.6472,3,301
+"Gaseosa cola 2,25 L + Pan francés 1 kg",Leche 1 L,0.0107,0.4243,1.6441,3,286
+Carbón 4 kg + Tomate 1 kg,Leche 1 L,0.0101,0.4212,1.632,3,270
+Carbón 4 kg + Chorizos 1 kg,Leche 1 L,0.0133,0.4154,1.6095,3,356
+Carbón 4 kg,Leche 1 L,0.0159,0.415,1.6081,2,425
+Milanesas 1 kg,Leche 1 L,0.0153,0.4142,1.6049,2,408
+Pan francés 1 kg + Té x 25,Leche 1 L,0.0117,0.4141,1.6045,3,311
+"Chorizos 1 kg + Gaseosa cola 2,25 L",Leche 1 L,0.012,0.4118,1.5957,3,320
+Leche 1 L + Soda 2 L,Pan francés 1 kg,0.0168,0.5144,1.5918,3,448
+Leche 1 L + Tomate 1 kg,Pan francés 1 kg,0.0198,0.5116,1.5833,3,529
+Huevos x 12 + Papas 1 kg,Leche 1 L,0.011,0.4066,1.5755,3,294
+Papas 1 kg + Soda 2 L,Leche 1 L,0.0105,0.3977,1.541,3,280
+Leche 1 L + Pollo entero,Pan francés 1 kg,0.0137,0.4973,1.5389,3,365
+Carbón 4 kg + Pan francés 1 kg,Leche 1 L,0.0105,0.3952,1.5313,3,281
+Leche 1 L + Manzana 1 kg,Pan francés 1 kg,0.013,0.4936,1.5276,3,348
+Cebolla 1 kg + Soda 2 L,Pan francés 1 kg,0.0105,0.4895,1.515,3,281
+Banana 1 kg + Soda 2 L,Pan francés 1 kg,0.0116,0.4844,1.499,3,310
+Leche 1 L + Pasta dental,Pan francés 1 kg,0.0129,0.4825,1.4933,3,345
+Pollo entero + Tomate 1 kg,Pan francés 1 kg,0.0116,0.4806,1.4874,3,310
+Cebolla 1 kg + Tomate 1 kg,Pan francés 1 kg,0.0115,0.4805,1.487,3,308
+Manzana 1 kg + Tomate 1 kg,Pan francés 1 kg,0.0111,0.4805,1.4869,3,295
+Pasta dental + Tomate 1 kg,Pan francés 1 kg,0.0115,0.4804,1.4868,3,307
+Carne picada 1 kg + Leche 1 L,Pan francés 1 kg,0.0133,0.4791,1.4828,3,356
+"Aceite de girasol 1,5 L + Leche 1 L",Pan francés 1 kg,0.0132,0.477,1.4761,3,352
+Cebolla 1 kg + Leche 1 L,Pan francés 1 kg,0.0138,0.4767,1.4752,3,368
+Jugo en polvo + Leche 1 L,Pan francés 1 kg,0.0122,0.4767,1.4752,3,327
+Leche 1 L + Shampoo,Pan francés 1 kg,0.0128,0.4757,1.4722,3,343
+"Aceite de girasol 1,5 L + Tomate 1 kg",Pan francés 1 kg,0.0114,0.4735,1.4654,3,304
+Galletitas dulces,Leche 1 L,0.0451,0.3777,1.4633,2,1204
+Huevos x 12 + Leche 1 L,Pan francés 1 kg,0.0138,0.4701,1.4547,3,369
+Shampoo + Tomate 1 kg,Pan francés 1 kg,0.0113,0.4696,1.4532,3,301
+Agua mineral 2 L + Leche 1 L,Pan francés 1 kg,0.0127,0.4683,1.4493,3,340
+Banana 1 kg + Tomate 1 kg,Pan francés 1 kg,0.0124,0.4663,1.443,3,332
+Tomate 1 kg,Leche 1 L,0.0387,0.3688,1.4287,2,1034
+Arroz 1 kg + Leche 1 L,Pan francés 1 kg,0.0125,0.4613,1.4277,3,334
+Carne picada 1 kg + Tomate 1 kg,Pan francés 1 kg,0.0109,0.4568,1.4138,3,291
+Banana 1 kg,Leche 1 L,0.0392,0.3648,1.4134,2,1047
+Huevos x 12 + Soda 2 L,Pan francés 1 kg,0.0106,0.4563,1.4122,3,282
+Arroz 1 kg + Tomate 1 kg,Pan francés 1 kg,0.0109,0.4562,1.412,3,292
+Leche 1 L + Té x 25,Pan francés 1 kg,0.0117,0.456,1.4112,3,311
+Leche 1 L + Mermelada,Pan francés 1 kg,0.0115,0.4529,1.4017,3,308
+Harina 1 kg + Tomate 1 kg,Pan francés 1 kg,0.0104,0.4511,1.3961,3,277
+Huevos x 12 + Tomate 1 kg,Pan francés 1 kg,0.013,0.4508,1.395,3,348
+Jugo en polvo + Tomate 1 kg,Pan francés 1 kg,0.0102,0.449,1.3896,3,273
+Harina 1 kg + Leche 1 L,Pan francés 1 kg,0.0123,0.4488,1.389,3,329
+Tomate 1 kg + Té x 25,Pan francés 1 kg,0.01,0.4482,1.3869,3,268
+Cebolla 1 kg,Leche 1 L,0.0289,0.3553,1.3765,2,772
+Mermelada + Tomate 1 kg,Pan francés 1 kg,0.0101,0.4441,1.3743,3,270
+Papas 1 kg + Soda 2 L,Pan francés 1 kg,0.0117,0.4432,1.3715,3,312
+Leche 1 L + Papas 1 kg,Pan francés 1 kg,0.0152,0.4412,1.3653,3,405
+Papas 1 kg,Leche 1 L,0.0344,0.3512,1.3607,2,918
+Soda 2 L,Leche 1 L,0.0326,0.3455,1.3386,2,871
+Agua mineral 2 L + Tomate 1 kg,Pan francés 1 kg,0.0107,0.4325,1.3384,3,285
+Galletitas dulces + Soda 2 L,Pan francés 1 kg,0.0102,0.4315,1.3355,3,271
+Pollo entero,Leche 1 L,0.0275,0.3438,1.332,2,734
+Shampoo,Leche 1 L,0.027,0.3404,1.3189,2,721
+Carne picada 1 kg,Leche 1 L,0.0278,0.34,1.3175,2,743
+Lavandina 1 L,Leche 1 L,0.0104,0.339,1.3136,2,277
+"Aceite de girasol 1,5 L",Leche 1 L,0.0276,0.3376,1.308,2,738
+Manzana 1 kg,Leche 1 L,0.0264,0.3365,1.3038,2,705
+Huevos x 12,Leche 1 L,0.0294,0.3356,1.3003,2,785
+Galletitas dulces + Tomate 1 kg,Pan francés 1 kg,0.0121,0.4197,1.2988,3,324
+Harina 1 kg,Leche 1 L,0.0275,0.3336,1.2927,2,733
+Pasta dental,Leche 1 L,0.0268,0.3319,1.2861,2,715
+Arroz 1 kg,Leche 1 L,0.0271,0.326,1.263,2,724
+Papas 1 kg + Tomate 1 kg,Pan francés 1 kg,0.0138,0.4064,1.2577,3,369
+Tomate 1 kg,Pan francés 1 kg,0.0423,0.4023,1.2449,2,1128
+Soda 2 L,Pan francés 1 kg,0.038,0.4022,1.2448,2,1014
+Mermelada,Leche 1 L,0.0255,0.3211,1.2439,2,680
+Jugo en polvo,Leche 1 L,0.0257,0.32,1.2397,2,686
+Té x 25,Leche 1 L,0.0255,0.3172,1.229,2,682
+Banana 1 kg + Papas 1 kg,Pan francés 1 kg,0.0104,0.3943,1.2203,3,278

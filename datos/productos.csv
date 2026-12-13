@@ -1,0 +1,59 @@
+producto,categoria,precio
+Yerba mate 1 kg,Almacén,4800
+Azúcar 1 kg,Almacén,1300
+Fideos secos 500 g,Almacén,1100
+Arroz 1 kg,Almacén,1600
+Harina 1 kg,Almacén,900
+"Aceite de girasol 1,5 L",Almacén,3200
+Puré de tomate,Almacén,800
+Salsa lista,Almacén,1200
+Queso rallado 150 g,Almacén,2400
+Galletitas de agua,Almacén,1000
+Galletitas dulces,Almacén,1300
+Mermelada,Almacén,1800
+Dulce de leche 400 g,Almacén,2200
+Café instantáneo,Almacén,3500
+Té x 25,Almacén,900
+Pan francés 1 kg,Panadería,2600
+Facturas x 6,Panadería,3000
+Bizcochos,Panadería,1500
+Prepizza,Panadería,1800
+Leche 1 L,Lácteos,1400
+Yogur bebible 1 L,Lácteos,2300
+Queso cremoso 1 kg,Lácteos,8500
+Manteca 200 g,Lácteos,2300
+Huevos x 12,Lácteos,3600
+Jamón cocido 200 g,Fiambrería,2800
+Salame 200 g,Fiambrería,3200
+Mortadela 200 g,Fiambrería,1700
+Carne picada 1 kg,Carnicería,8500
+Milanesas 1 kg,Carnicería,9800
+Pollo entero,Carnicería,7000
+Chorizos 1 kg,Carnicería,7500
+Carbón 4 kg,Carnicería,4500
+Papas 1 kg,Verdulería,900
+Cebolla 1 kg,Verdulería,800
+Tomate 1 kg,Verdulería,2200
+Lechuga,Verdulería,1200
+Banana 1 kg,Verdulería,1900
+Manzana 1 kg,Verdulería,2400
+Limón 1 kg,Verdulería,1500
+"Gaseosa cola 2,25 L",Bebidas,3300
+Agua mineral 2 L,Bebidas,1300
+Jugo en polvo,Bebidas,400
+Soda 2 L,Bebidas,1100
+Alfajor,Kiosco,900
+Papas fritas 150 g,Kiosco,2100
+Chicles,Kiosco,500
+Chocolate 100 g,Kiosco,2300
+Turrón,Kiosco,400
+Lavandina 1 L,Limpieza,900
+Detergente 500 ml,Limpieza,1500
+Jabón en polvo 800 g,Limpieza,4200
+Papel higiénico x 4,Limpieza,2600
+Esponja,Limpieza,700
+Pañales x 30,Bebé e higiene,14000
+Toallitas húmedas,Bebé e higiene,2800
+Shampoo,Bebé e higiene,3600
+Jabón de tocador,Bebé e higiene,900
+Pasta dental,Bebé e higiene,1800
